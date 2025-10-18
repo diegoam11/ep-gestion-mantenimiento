@@ -1,0 +1,94 @@
+# =====================================
+# PYTHON
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# =====================================
+# DJANGO / WEB
+# =====================================
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# =====================================
+# MIGRATIONS (se recomienda ignorarlas
+# en etapas iniciales o prototipos)
+# =====================================
+**/migrations/*
+!**/migrations/__init__.py
+
+# =====================================
+# ENTORNO VIRTUAL
+# =====================================
+venv/
+env/
+ENV/
+.venv/
+.env/
+env.bak/
+env-old/
+
+# =====================================
+# CONFIGURACIÓN LOCAL Y SECRETOS
+# =====================================
+.env
+*.env
+secrets.json
+config.yaml
+settings_local.py
+
+# =====================================
+# IDEs / EDITORES
+# =====================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =====================================
+# PRUEBAS / COVERAGE
+# =====================================
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+
+# =====================================
+# REPORTES / DOCUMENTACIÓN
+# =====================================
+docs/_build/
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+
+# =====================================
+# PRE-COMMIT / BANDIT / SAST
+# =====================================
+.bandit
+.pre-commit-config.yaml
+.pre-commit-hooks.yaml
+
+# =====================================
+# SISTEMA OPERATIVO
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini

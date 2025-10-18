@@ -1,0 +1,5 @@
+profile:
+  targets:
+    - "./core"
+  severity: ['HIGH', 'MEDIUM']
+  confidence: ['HIGH', 'MEDIUM']
